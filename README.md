@@ -1,2 +1,4 @@
-# USB-Repair-Linux-
-LINUX ONLY (May work on MacOS but not tested). This allows you to repair corrupted USB devices (there must not be a hardware problem).  This script must be run in a terminal and must have execute permissions (you can find instructions on how to grant execute permissions online or in the REDAME file).
+Thank you for reading this document. It will explain some things about this software. This software should only be used on Linux. Here's how to use it: First, download the compressed USBRepair folder. Then, extract it. Once extracted, you will find USBRepairScript.sh. Open a terminal and grant execute permissions to the software using the command `chmod +x [path to script]
+Replace [script path] with the script's path on your computer. You must have an administrator account for this; if you are a standard user, ask an administrator for access to run the software. Once that's done, drag the script to the terminal and press Enter. Choose the options you want, and it will begin. Once finished, your USB device will be usable.
+
+THIS SOFTWARE MUST NOT BE USED FOR COMMERCIAL PURPOSES. YOU MUST ONLY USE IT FOR YOUR OWN PERSONAL USE, SHARE IT WITH YOUR FRIENDS, OR CREATE A TUTORIAL ON YOUTUBE OR ANOTHER WEBSITE FOR THIS SOFTWARE.
